@@ -1,0 +1,18 @@
+WordPress:
+  - 'body="wp-content" || body="wp-includes" || header="wordpress"'
+Drupal:
+  - 'header="x-drupal" || body="drupal.settings"'
+Joomla:
+  - 'body="joomla" || body="com_content"'
+React:
+  - 'body="reactroot" || body="__next"'
+Vue:
+  - 'body="id=\"app\"" || body~="data-v-[a-z0-9]+"'
+Cloudflare:
+  - 'header="cf-ray" || server="cloudflare" || content_type!="" && header="cf-cache-status"'
+Nginx:
+  - 'server="nginx"'
+Apache:
+  - 'server="apache"'
+PHP:
+  - 'header="x-powered-by: php" || body=".php"'
